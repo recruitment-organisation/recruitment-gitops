@@ -33,11 +33,27 @@
       "webOrigins": [
         "http://app.98-94-201-79.sslip.io",
         "http://api.98-94-201-79.sslip.io"
+      ],
+      "protocolMappers": [
+        {
+          "name": "company-id",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-attribute-mapper",
+          "config": {
+            "user.attribute": "companyId",
+            "claim.name": "companyId",
+            "jsonType.label": "long",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
       ]
     }
   ],
   "roles": {
     "realm": [
+      { "name": "ADMIN" },
       { "name": "HR" },
       { "name": "EMPLOYEE" },
       { "name": "CANDIDATE" },

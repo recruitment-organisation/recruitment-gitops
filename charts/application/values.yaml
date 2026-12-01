@@ -87,3 +87,5 @@ ingress:
   annotations: {}
   hosts: []
   tls: []
+monitoring:
+  enabled: false

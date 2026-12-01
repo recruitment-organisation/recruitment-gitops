@@ -1,5 +1,5 @@
 fullnameOverride: employee-service
-replicas: 2
+replicas: 1
 image:
   repository: ihab0/employee-service
   tag: "9.0.0"
