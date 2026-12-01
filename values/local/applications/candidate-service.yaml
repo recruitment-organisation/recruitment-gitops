@@ -43,3 +43,5 @@ autoscaling:
 podDisruptionBudget:
   enabled: true
   minAvailable: 1
+monitoring:
+  enabled: true

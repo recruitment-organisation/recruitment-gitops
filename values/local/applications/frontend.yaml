@@ -48,3 +48,5 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
+monitoring:
+  enabled: false

@@ -101,3 +101,5 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
+monitoring:
+  enabled: true

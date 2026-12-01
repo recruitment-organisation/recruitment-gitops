@@ -28,6 +28,8 @@ env:
     value: micro-service
   - name: FLOWABLE_DB_URL
     value: jdbc:postgresql://recruitment-db:5432/flowable
+  - name: SPRING_CLOUD_OPENFEIGN_CIRCUITBREAKER_ENABLED
+    value: "false"
 secretEnv: []
 existingSecret: workflow-service-credentials
 serviceAccount:
@@ -41,3 +43,5 @@ autoscaling:
 podDisruptionBudget:
   enabled: true
   minAvailable: 1
+monitoring:
+  enabled: true

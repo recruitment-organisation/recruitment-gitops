@@ -26,3 +26,5 @@ autoscaling:
   targetCPUUtilizationPercentage: 65
 podDisruptionBudget:
   enabled: false
+monitoring:
+  enabled: true
