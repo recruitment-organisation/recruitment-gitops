@@ -2,7 +2,7 @@ fullnameOverride: config-service
 replicas: 1
 image:
   repository: ihab0/config-service
-  tag: "7.0.0"
+  tag: "9.0.0"
 container:
   port: 9999
 service:
