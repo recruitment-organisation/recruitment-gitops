@@ -24,15 +24,15 @@
       "directAccessGrantsEnabled": true,
       "standardFlowEnabled": true,
       "serviceAccountsEnabled": true,
-      "rootUrl": "http://app.98-94-201-79.sslip.io",
+      "rootUrl": "http://app.{{ .Values.global.sslipDomain }}",
       "baseUrl": "/",
       "redirectUris": [
-        "http://app.98-94-201-79.sslip.io/*",
-        "http://api.98-94-201-79.sslip.io/*"
+        "http://app.{{ .Values.global.sslipDomain }}/*",
+        "http://api.{{ .Values.global.sslipDomain }}/*"
       ],
       "webOrigins": [
-        "http://app.98-94-201-79.sslip.io",
-        "http://api.98-94-201-79.sslip.io"
+        "http://app.{{ .Values.global.sslipDomain }}",
+        "http://api.{{ .Values.global.sslipDomain }}"
       ],
       "protocolMappers": [
         {

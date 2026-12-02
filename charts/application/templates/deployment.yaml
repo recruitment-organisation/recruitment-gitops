@@ -18,6 +18,11 @@ spec:
     metadata:
       labels:
         {{- include "service.selectorLabels" . | nindent 8 }}
+      annotations:
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        {{- if .Values.realmConfig }}
+        checksum/realm-config: {{ include (print $.Template.BasePath "/realm-configmap.yaml") . | sha256sum }}
+        {{- end }}
 
     spec:
       {{- with .Values.podSecurityContext }}

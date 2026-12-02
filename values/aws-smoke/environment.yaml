@@ -1,0 +1,5 @@
+# Temporary public DNS suffix for the AWS smoke ingress NLB.
+# Update this single value when the NLB address changes; service values derive
+# their app, API and Keycloak hostnames from it.
+global:
+  sslipDomain: 44-208-65-2.sslip.io

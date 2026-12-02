@@ -9,6 +9,6 @@ metadata:
 
 data:
   {{- range .Values.env }}
-  {{ .name }}: {{ .value | quote }}
+  {{ .name }}: {{ tpl (toString .value) $ | quote }}
   {{- end }}
 {{- end }}

@@ -16,12 +16,12 @@ spec:
   {{- end }}
   {{- with .Values.ingress.tls }}
   tls:
-    {{- toYaml . | nindent 4 }}
+    {{- tpl (toYaml .) $ | nindent 4 }}
   {{- end }}
   rules:
     {{- range .Values.ingress.hosts }}
     - {{- with .host }}
-      host: {{ . | quote }}
+      host: {{ tpl . $ | quote }}
       {{- end }}
       http:
         paths:

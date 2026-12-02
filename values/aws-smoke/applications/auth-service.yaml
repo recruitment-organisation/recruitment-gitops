@@ -21,7 +21,7 @@ env:
   - name: KEYCLOAK_SERVER_URL
     value: http://keycloak-service:8080
   - name: KEYCLOAK_ISSUER_URI
-    value: http://auth.98-94-201-79.sslip.io
+    value: 'https://auth.{{ .Values.global.sslipDomain }}'
   - name: KEYCLOAK_REALM
     value: micro-service
   - name: KEYCLOAK_CLIENT_ID

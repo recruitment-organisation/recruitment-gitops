@@ -8,5 +8,5 @@ metadata:
     {{- include "service.labels" . | nindent 4 }}
 data:
   {{ .Values.realmConfig.fileName }}: |-
-{{ .Files.Get .Values.realmConfig.sourceFile | required "realmConfig.sourceFile est obligatoire" | indent 4 }}
+{{ tpl (.Files.Get .Values.realmConfig.sourceFile | required "realmConfig.sourceFile est obligatoire") . | indent 4 }}
 {{- end }}

@@ -30,6 +30,7 @@ spec:
         helm:
           releaseName: '{{ .fullnameOverride }}'
           valueFiles:
+            - '../../values/aws-smoke/environment.yaml'
             - '../../values/aws-smoke/applications/{{ .path.filename }}'
       destination:
         server: https://kubernetes.default.svc

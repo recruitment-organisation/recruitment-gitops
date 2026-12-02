@@ -2,7 +2,7 @@ fullnameOverride: frontend
 replicas: 1
 image:
   repository: ihab0/frontend
-  tag: "9.0.0"
+  tag: "9.0.1"
 container:
   port: 80
 service:
@@ -47,7 +47,7 @@ ingress:
   enabled: true
   className: nginx
   hosts:
-    - host: app.98-94-201-79.sslip.io
+    - host: 'app.{{ .Values.global.sslipDomain }}'
       paths:
         - path: /
           pathType: Prefix
