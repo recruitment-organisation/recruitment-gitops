@@ -2,7 +2,7 @@ fullnameOverride: frontend
 replicas: 1
 image:
   repository: ihab0/frontend
-  tag: "9.0.1"
+  tag: "9.0.3"
 container:
   port: 80
 service:
@@ -51,3 +51,7 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
+
+env:
+  - name: GATEWAY_HOST
+    value: "gateway-service.recruitment.svc.cluster.local"
